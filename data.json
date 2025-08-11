@@ -1,0 +1,324 @@
+{
+  "title": "Alex’s Functional Strength & Athletic Trainer",
+  "accent": "#2F80ED",
+  "days": [
+    {
+      "id": "day1",
+      "name": "Day 1 – Lower Body Power & Strength",
+      "exercises": [
+        {
+          "name": "Back Squat",
+          "sets": 4,
+          "reps": "5",
+          "rest": 90,
+          "subs": [
+            "Front Squat",
+            "Goblet Squat",
+            "Safety Bar Squat"
+          ]
+        },
+        {
+          "name": "Romanian Deadlift",
+          "sets": 4,
+          "reps": "8",
+          "rest": 90,
+          "subs": [
+            "Barbell Hip Hinge",
+            "DB Romanian Deadlift",
+            "Good Morning"
+          ]
+        },
+        {
+          "name": "Bulgarian Split Squat",
+          "sets": 3,
+          "reps": "10 / leg",
+          "rest": 60,
+          "subs": [
+            "Walking Lunge",
+            "Reverse Lunge",
+            "Step-Up"
+          ]
+        },
+        {
+          "name": "Box Jump",
+          "sets": 3,
+          "reps": "8",
+          "rest": 60,
+          "subs": [
+            "Broad Jump",
+            "Jump Squat",
+            "Step-Up Jump"
+          ]
+        },
+        {
+          "name": "Plank",
+          "sets": 3,
+          "reps": "45 sec",
+          "rest": 45,
+          "subs": [
+            "Side Plank",
+            "Dead Bug",
+            "Hollow Hold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "day2",
+      "name": "Day 2 – Upper Body Push (Strength & Athletic)",
+      "exercises": [
+        {
+          "name": "Bench Press",
+          "sets": 4,
+          "reps": "6",
+          "rest": 90,
+          "subs": [
+            "DB Bench Press",
+            "Push-Ups",
+            "Floor Press"
+          ]
+        },
+        {
+          "name": "Overhead Press",
+          "sets": 4,
+          "reps": "8",
+          "rest": 90,
+          "subs": [
+            "DB Shoulder Press",
+            "Arnold Press",
+            "Landmine Press"
+          ]
+        },
+        {
+          "name": "Dumbbell Incline Press",
+          "sets": 3,
+          "reps": "10",
+          "rest": 60,
+          "subs": [
+            "Incline Push-Ups",
+            "Incline Barbell Press",
+            "Cable Press"
+          ]
+        },
+        {
+          "name": "Medicine Ball Slam",
+          "sets": 3,
+          "reps": "12",
+          "rest": 45,
+          "subs": [
+            "Battling Ropes Slams",
+            "Kettlebell Swing",
+            "Push Press"
+          ]
+        },
+        {
+          "name": "Battle Rope Waves",
+          "sets": 4,
+          "reps": "20 sec",
+          "rest": 45,
+          "subs": [
+            "Sled Push",
+            "AirBike Sprint 20s",
+            "Row Erg Sprint 20s"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "day3",
+      "name": "Day 3 – Conditioning & Core",
+      "exercises": [
+        {
+          "name": "Sled Push",
+          "sets": 6,
+          "reps": "20 m",
+          "rest": 60,
+          "subs": [
+            "Treadmill Push",
+            "Prowler Push",
+            "Hill Sprint 10–15s"
+          ]
+        },
+        {
+          "name": "Kettlebell Swing",
+          "sets": 4,
+          "reps": "15",
+          "rest": 45,
+          "subs": [
+            "DB Swing",
+            "Hip Thrust",
+            "Row Erg 250m"
+          ]
+        },
+        {
+          "name": "Burpees",
+          "sets": 4,
+          "reps": "12",
+          "rest": 45,
+          "subs": [
+            "Up-Downs (no push-up)",
+            "Row 150m Sprint",
+            "SkiErg 20s"
+          ]
+        },
+        {
+          "name": "Hanging Leg Raise",
+          "sets": 3,
+          "reps": "12",
+          "rest": 45,
+          "subs": [
+            "Captains Chair Knee Raise",
+            "Lying Leg Raise",
+            "Dead Bug"
+          ]
+        },
+        {
+          "name": "Side Plank",
+          "sets": 3,
+          "reps": "30 sec / side",
+          "rest": 30,
+          "subs": [
+            "Pallof Press Hold",
+            "Bird Dog Hold",
+            "Suitcase Carry 20m"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "day4",
+      "name": "Day 4 – Upper Body Pull (Strength & Athletic)",
+      "exercises": [
+        {
+          "name": "Pull-Ups",
+          "sets": 4,
+          "reps": "6–8",
+          "rest": 90,
+          "subs": [
+            "Chin-Ups",
+            "Neutral Grip Pull-Ups",
+            "Lat Pulldown"
+          ]
+        },
+        {
+          "name": "Bent-Over Barbell Row",
+          "sets": 4,
+          "reps": "8",
+          "rest": 90,
+          "subs": [
+            "One-Arm DB Row",
+            "Chest-Supported Row",
+            "Cable Row"
+          ]
+        },
+        {
+          "name": "Seated Cable Row",
+          "sets": 3,
+          "reps": "10",
+          "rest": 60,
+          "subs": [
+            "Machine Row",
+            "Band Row",
+            "Inverted Row"
+          ]
+        },
+        {
+          "name": "Face Pull",
+          "sets": 3,
+          "reps": "12",
+          "rest": 45,
+          "subs": [
+            "Band Face Pull",
+            "Rear Delt Fly",
+            "High Row"
+          ]
+        },
+        {
+          "name": "Farmer’s Carry",
+          "sets": 5,
+          "reps": "20 m",
+          "rest": 60,
+          "subs": [
+            "Suitcase Carry",
+            "Trap Bar Carry",
+            "Overhead Carry 10m"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "day5",
+      "name": "Day 5 – Full-Body Athletic Circuit",
+      "circuit": true,
+      "rounds": "3–4",
+      "betweenExercisesRest": "15–30 sec",
+      "betweenRoundsRest": "2–3 min",
+      "exercises": [
+        {
+          "name": "Jump Squat",
+          "sets": 1,
+          "reps": "10",
+          "rest": 0,
+          "subs": [
+            "Box Jump",
+            "Broad Jump",
+            "KB Swing 15"
+          ]
+        },
+        {
+          "name": "Explosive Push-Ups",
+          "sets": 1,
+          "reps": "12",
+          "rest": 0,
+          "subs": [
+            "Clap Push-Ups",
+            "DB Bench 10",
+            "Med Ball Chest Pass 10"
+          ]
+        },
+        {
+          "name": "Med Ball Overhead Throw",
+          "sets": 1,
+          "reps": "10",
+          "rest": 0,
+          "subs": [
+            "MB Slam 10",
+            "Push Press 8",
+            "Kettlebell Push Press 8"
+          ]
+        },
+        {
+          "name": "KB Clean & Press (each arm)",
+          "sets": 1,
+          "reps": "8/arm",
+          "rest": 0,
+          "subs": [
+            "DB Clean & Press 8/arm",
+            "Push Press 10",
+            "Snatch (light) 6/arm"
+          ]
+        },
+        {
+          "name": "Mountain Climbers",
+          "sets": 1,
+          "reps": "30 sec",
+          "rest": 0,
+          "subs": [
+            "Row Erg 150m",
+            "SkiErg 20s",
+            "AirBike 20s"
+          ]
+        }
+      ]
+    }
+  ],
+  "mobility": [
+    "Standing Quad Stretch – 30 sec each",
+    "Hamstring Stretch – 30 sec each",
+    "Hip Flexor Stretch – 30 sec each",
+    "Cat-Cow – 8–10 slow reps",
+    "Seated Spinal Twist – 20–30 sec each",
+    "Shoulder Cross-Body – 20–30 sec each",
+    "Chest Opener – 30 sec"
+  ]
+}
